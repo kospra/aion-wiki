@@ -2018,11 +2018,11 @@
     }
   },
   {
-    "sourceId": "block-1309",
+    "sourceId": "block-1436",
     "disposition": "rendered",
     "primary": {
       "pageSlug": "global-stat-priorities-by-equipment",
-      "blockIds": ["block-1309"]
+      "blockIds": ["block-1436"]
     }
   },
   {
@@ -2726,56 +2726,6 @@
   },
   {
     "sourceId": "block-0350",
-    "disposition": "layout-only",
-    "reason": "Empty document spacing is normalized by article layout."
-  },
-  {
-    "sourceId": "block-1368",
-    "disposition": "rendered",
-    "primary": {
-      "pageSlug": "raid-accuracy-and-critical-hit-requirements",
-      "blockIds": ["block-1368"]
-    }
-  },
-  {
-    "sourceId": "block-1369",
-    "disposition": "rendered",
-    "primary": {
-      "pageSlug": "raid-accuracy-and-critical-hit-requirements",
-      "blockIds": ["block-1369"]
-    }
-  },
-  {
-    "sourceId": "block-1370",
-    "disposition": "rendered",
-    "primary": {
-      "pageSlug": "raid-accuracy-and-critical-hit-requirements",
-      "blockIds": ["block-1370"]
-    }
-  },
-  {
-    "sourceId": "block-1371",
-    "disposition": "rendered",
-    "primary": {
-      "pageSlug": "raid-accuracy-and-critical-hit-requirements",
-      "blockIds": ["block-1371"]
-    }
-  },
-  {
-    "sourceId": "block-1372",
-    "disposition": "layout-only",
-    "reason": "Empty document spacing is normalized by article layout."
-  },
-  {
-    "sourceId": "block-1373",
-    "disposition": "rendered",
-    "primary": {
-      "pageSlug": "raid-accuracy-and-critical-hit-requirements",
-      "blockIds": ["block-1373"]
-    }
-  },
-  {
-    "sourceId": "block-1374",
     "disposition": "layout-only",
     "reason": "Empty document spacing is normalized by article layout."
   },

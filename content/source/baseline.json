@@ -1,6 +1,6 @@
 {
   "fingerprints": {
-    "html": "c15d248f5b431ae3c1bbb57b0c87e6164f90312fdffddb6245349957d7ae0d22"
+    "html": "3c66eabe24073e03c189477813a547fcb68fdd27839ecc6ce899fc14fc7d346c"
   },
   "blocks": [
     {
@@ -3505,17 +3505,17 @@
       "level": 0
     },
     {
-      "id": "block-1309",
+      "id": "block-1436",
       "tag": "li",
-      "text": "Precision (≈ 6%) *may not be needed b/c of new Global 50% crit cap, depends on Ludra caps",
-      "numbers": ["6", "50"],
+      "text": "Precision (≈ 6%)",
+      "numbers": ["6"],
       "figureIds": [],
       "links": [],
       "formatting": [
         {
-          "text": "≈ 6%) *may not be needed b/c of new Global 50% crit cap, depends on Ludra caps",
+          "text": "≈ 6%)",
           "start": 11,
-          "end": 89,
+          "end": 16,
           "emphasis": true
         }
       ],
@@ -4521,15 +4521,15 @@
     {
       "id": "block-0331",
       "tag": "p",
-      "text": "Important Note: Some classes may want to swap a line for a different stat, i.e. assassin would take Death instead of Space",
+      "text": "Important Note: Some classes may want to swap a line for a different stat",
       "numbers": [],
       "figureIds": [],
       "links": [],
       "formatting": [
         {
-          "text": "Important Note: Some classes may want to swap a line for a different stat, i.e. assassin would take Death instead of Space",
+          "text": "Important Note: Some classes may want to swap a line for a different stat",
           "start": 0,
-          "end": 122,
+          "end": 73,
           "strong": true,
           "highlight": "#f8f9fa"
         }
@@ -4790,89 +4790,6 @@
     {
       "id": "block-0350",
       "tag": "p",
-      "text": "",
-      "numbers": [],
-      "figureIds": [],
-      "links": [],
-      "formatting": []
-    },
-    {
-      "id": "block-1368",
-      "tag": "p",
-      "text": "First Clear Group (Failure Guild) avg DPS per person",
-      "numbers": [],
-      "figureIds": [],
-      "links": [],
-      "formatting": [
-        {
-          "text": "First Clear Group (Failure Guild) avg DPS per person",
-          "start": 0,
-          "end": 52,
-          "strong": true
-        }
-      ]
-    },
-    {
-      "id": "block-1369",
-      "tag": "li",
-      "text": "Boss 1 (Rahu): ≈ 123k",
-      "numbers": ["1", "123"],
-      "figureIds": [],
-      "links": [],
-      "formatting": [],
-      "ordered": false,
-      "level": 0
-    },
-    {
-      "id": "block-1370",
-      "tag": "li",
-      "text": "Boss 2 (Ketu): ≈ 108k",
-      "numbers": ["2", "108"],
-      "figureIds": [],
-      "links": [],
-      "formatting": [],
-      "ordered": false,
-      "level": 0
-    },
-    {
-      "id": "block-1371",
-      "tag": "li",
-      "text": "Ludra: ≈ 76k DPS with ≈ 2.5 minutes to spare",
-      "numbers": ["76", "2.5"],
-      "figureIds": [],
-      "links": [],
-      "formatting": [],
-      "ordered": false,
-      "level": 0
-    },
-    {
-      "id": "block-1372",
-      "tag": "p",
-      "text": "",
-      "numbers": [],
-      "figureIds": [],
-      "links": [],
-      "formatting": []
-    },
-    {
-      "id": "block-1373",
-      "tag": "p",
-      "text": "*Note: Failure spec’d heavily into defense/survivability, going as far as taking defensive stigmas at the cost of dmg",
-      "numbers": [],
-      "figureIds": [],
-      "links": [],
-      "formatting": [
-        {
-          "text": "*Note: Failure spec’d heavily into defense/survivability, going as far as taking defensive stigmas at the cost of dmg",
-          "start": 0,
-          "end": 117,
-          "emphasis": true
-        }
-      ]
-    },
-    {
-      "id": "block-1374",
-      "tag": "h3",
       "text": "",
       "numbers": [],
       "figureIds": [],
