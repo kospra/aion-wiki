@@ -319,5 +319,19 @@
     "report": "content/source/changes/2026-11-23-1558.md",
     "baselineDigest": "f9255d2c083a2c9ca80f210b20f36d37238e4ea1b29f8c1167b60252b41b0978",
     "pending": []
+  },
+  {
+    "capturedAt": "2026-12-07T17:00:50.712Z",
+    "fingerprints": {
+      "html": "18631c955749bcdafc61b7d02f5d76dccc223db31c122dd7d84e839ad4628d51"
+    },
+    "updateNote": "*Update Notes: Currently testing Global Stat Efficiency values with AionLab, will update a Global version of End-Game Damage Effeciency Numbers",
+    "blocks": 1358,
+    "figures": 94,
+    "nextBlock": 1438,
+    "nextFigure": 98,
+    "report": "content/source/changes/2026-12-07-1700.md",
+    "baselineDigest": "ce6faa6537563ab2fa964c0d022c1e436324033be80909984aab81175480208c",
+    "pending": []
   }
 ]

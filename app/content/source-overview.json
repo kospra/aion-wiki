@@ -306,7 +306,7 @@
       "kind": "paragraph",
       "content": [
         {
-          "text": "As of 11/8/06 I’ve hit Rank 1 across multiple fights across every CP bracket so far starting from 150~200 thru 225~250. My weekly and all-time rankings on Notmeter can be found here: "
+          "text": "As of 12/6/06 I’ve hit Rank 1 across multiple fights and CP brackets so far starting from 150~200 thru 275~300. My weekly and all-time rankings on Notmeter can be found here: "
         },
         {
           "text": "https://tinyurl.com/vtct49t2",
@@ -326,6 +326,12 @@
       "sourceIds": ["block-1362"],
       "kind": "figure",
       "figureId": "figure-096"
+    },
+    {
+      "id": "block-1437",
+      "sourceIds": ["block-1437"],
+      "kind": "figure",
+      "figureId": "figure-097"
     },
     {
       "id": "block-1333",

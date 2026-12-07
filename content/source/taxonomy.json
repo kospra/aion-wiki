@@ -5,8 +5,14 @@
     "title": "About the source and author",
     "firstBlock": "block-0001",
     "lastBlock": "block-1334",
-    "nonemptyBlocks": 26,
-    "figures": ["figure-001", "figure-002", "figure-095", "figure-096"]
+    "nonemptyBlocks": 27,
+    "figures": [
+      "figure-001",
+      "figure-002",
+      "figure-095",
+      "figure-096",
+      "figure-097"
+    ]
   },
   {
     "slug": "gear-anatomy-and-stat-layers",

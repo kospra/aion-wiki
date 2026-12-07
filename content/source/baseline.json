@@ -1,6 +1,6 @@
 {
   "fingerprints": {
-    "html": "3c66eabe24073e03c189477813a547fcb68fdd27839ecc6ce899fc14fc7d346c"
+    "html": "18631c955749bcdafc61b7d02f5d76dccc223db31c122dd7d84e839ad4628d51"
   },
   "blocks": [
     {
@@ -441,8 +441,8 @@
     {
       "id": "block-1361",
       "tag": "p",
-      "text": "As of 11/8/06 I’ve hit Rank 1 across multiple fights across every CP bracket so far starting from 150~200 thru 225~250. My weekly and all-time rankings on Notmeter can be found here: https://tinyurl.com/vtct49t2",
-      "numbers": ["11", "8", "06", "1", "150", "200", "225", "250", "49", "2"],
+      "text": "As of 12/6/06 I’ve hit Rank 1 across multiple fights and CP brackets so far starting from 150~200 thru 275~300. My weekly and all-time rankings on Notmeter can be found here: https://tinyurl.com/vtct49t2",
+      "numbers": ["12", "6", "06", "1", "150", "200", "275", "300", "49", "2"],
       "figureIds": [],
       "links": [
         {
@@ -453,8 +453,8 @@
       "formatting": [
         {
           "text": "https://tinyurl.com/vtct49t2",
-          "start": 183,
-          "end": 211,
+          "start": 175,
+          "end": 203,
           "underline": true
         }
       ]
@@ -483,6 +483,15 @@
       "text": "",
       "numbers": [],
       "figureIds": ["figure-096"],
+      "links": [],
+      "formatting": []
+    },
+    {
+      "id": "block-1437",
+      "tag": "p",
+      "text": "",
+      "numbers": [],
+      "figureIds": ["figure-097"],
       "links": [],
       "formatting": []
     },
@@ -15914,6 +15923,14 @@
       "src": "/images/guide/42a032ee0d495ef33324d8368f5cde5e81834c187f7025904680df3f70d6cb69.png",
       "width": 1223,
       "height": 1124
+    },
+    {
+      "id": "figure-097",
+      "sourceId": "block-1437",
+      "sha256": "ca9f01a9c9735d2d41e085fd8c0cef64b5ec9fe4ed6b97a34e6ff7d44b4e9104",
+      "src": "/images/guide/ca9f01a9c9735d2d41e085fd8c0cef64b5ec9fe4ed6b97a34e6ff7d44b4e9104.png",
+      "width": 1220,
+      "height": 1134
     },
     {
       "id": "figure-003",
