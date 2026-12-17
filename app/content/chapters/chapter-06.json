@@ -1453,6 +1453,272 @@
             "text": "OPTION 1 (DOUBLE CHANCE)"
           }
         ]
+      },
+      {
+        "id": "list-block-1440",
+        "sourceIds": [],
+        "kind": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "id": "block-1440",
+              "sourceIds": ["block-1440"],
+              "kind": "paragraph",
+              "content": [
+                {
+                  "text": "PUNISHING"
+                }
+              ]
+            },
+            {
+              "id": "list-block-1441",
+              "sourceIds": [],
+              "kind": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "id": "block-1441",
+                    "sourceIds": ["block-1441"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "BELL (DESTRUCTION)"
+                      }
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "id": "block-1442",
+                    "sourceIds": ["block-1442"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "SCALES (DESTRUCTION, DESTINY)"
+                      }
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "id": "block-1443",
+                    "sourceIds": ["block-1443"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "COMPASS (DEATH)"
+                      }
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "id": "block-1444",
+                    "sourceIds": ["block-1444"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "MIRROR (WISDOM)"
+                      }
+                    ]
+                  }
+                ]
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "id": "list-block-1445",
+        "sourceIds": [],
+        "kind": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "id": "block-1445",
+              "sourceIds": ["block-1445"],
+              "kind": "paragraph",
+              "content": [
+                {
+                  "text": "VIGOR"
+                }
+              ]
+            },
+            {
+              "id": "list-block-1446",
+              "sourceIds": [],
+              "kind": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "id": "block-1446",
+                    "sourceIds": ["block-1446"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "CHALICE (TIME)"
+                      }
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "id": "block-1447",
+                    "sourceIds": ["block-1447"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "PARCHMENT (LIFE)"
+                      }
+                    ]
+                  }
+                ]
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "id": "block-1449",
+        "sourceIds": ["block-1449"],
+        "kind": "paragraph",
+        "content": [
+          {
+            "text": "OPTION 2 (CDR)"
+          }
+        ]
+      },
+      {
+        "id": "list-block-1450",
+        "sourceIds": [],
+        "kind": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "id": "block-1450",
+              "sourceIds": ["block-1450"],
+              "kind": "paragraph",
+              "content": [
+                {
+                  "text": "PUNISHING"
+                }
+              ]
+            },
+            {
+              "id": "list-block-1451",
+              "sourceIds": [],
+              "kind": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "id": "block-1451",
+                    "sourceIds": ["block-1451"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "BELL (DESTRUCTION)"
+                      }
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "id": "block-1452",
+                    "sourceIds": ["block-1452"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "SCALES (DESTRUCTION, DESTINY)"
+                      }
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "id": "block-1453",
+                    "sourceIds": ["block-1453"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "COMPASS (DEATH)"
+                      }
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "id": "block-1454",
+                    "sourceIds": ["block-1454"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "PARCHMENT (DESTINY)"
+                      }
+                    ]
+                  }
+                ]
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "id": "list-block-1455",
+        "sourceIds": [],
+        "kind": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "id": "block-1455",
+              "sourceIds": ["block-1455"],
+              "kind": "paragraph",
+              "content": [
+                {
+                  "text": "VIGOR"
+                }
+              ]
+            },
+            {
+              "id": "list-block-1456",
+              "sourceIds": [],
+              "kind": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "id": "block-1456",
+                    "sourceIds": ["block-1456"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "MIRROR (ILLUSION)"
+                      }
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "id": "block-1457",
+                    "sourceIds": ["block-1457"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "CHALICE (TIME)"
+                      }
+                    ]
+                  }
+                ]
+              ]
+            }
+          ]
+        ]
       }
     ]
   }
