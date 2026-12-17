@@ -1111,7 +1111,7 @@
         "kind": "heading",
         "content": [
           {
-            "text": "8-Card Setup"
+            "text": "8-Card Setup - TW/KR (GLOBAL BELOW)"
           }
         ],
         "level": 3
@@ -1432,6 +1432,26 @@
               ]
             }
           ]
+        ]
+      },
+      {
+        "id": "block-1438",
+        "sourceIds": ["block-1438"],
+        "kind": "paragraph",
+        "content": [
+          {
+            "text": "8-Card Setup - GLOBAL"
+          }
+        ]
+      },
+      {
+        "id": "block-1439",
+        "sourceIds": ["block-1439"],
+        "kind": "paragraph",
+        "content": [
+          {
+            "text": "OPTION 1 (DOUBLE CHANCE)"
+          }
         ]
       }
     ]
