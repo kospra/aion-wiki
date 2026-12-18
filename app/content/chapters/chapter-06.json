@@ -1527,16 +1527,18 @@
                 ]
               ]
             }
-          ]
-        ]
-      },
-      {
-        "id": "list-block-1445",
-        "sourceIds": [],
-        "kind": "list",
-        "ordered": false,
-        "items": [
+          ],
           [
+            {
+              "id": "block-1464",
+              "sourceIds": ["block-1464"],
+              "kind": "paragraph",
+              "content": [
+                {
+                  "text": "OPTION A: NO SET (FOR MORE GODSTAT)"
+                }
+              ]
+            },
             {
               "id": "list-block-1446",
               "sourceIds": [],
@@ -1551,6 +1553,138 @@
                     "content": [
                       {
                         "text": "CHALICE (TIME)"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "list-block-1465",
+                    "sourceIds": [],
+                    "kind": "list",
+                    "ordered": false,
+                    "items": [
+                      [
+                        {
+                          "id": "block-1465",
+                          "sourceIds": ["block-1465"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "PRIMAL VIGOR (CAN CRAFT 2 LINE CARD)"
+                            }
+                          ]
+                        }
+                      ],
+                      [
+                        {
+                          "id": "block-1466",
+                          "sourceIds": ["block-1466"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "PROTECTED SOUL (CAN CRAFT 4 LINE CARD) + 5 MORE GODSTAT"
+                            }
+                          ]
+                        }
+                      ],
+                      [
+                        {
+                          "id": "block-1467",
+                          "sourceIds": ["block-1467"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "INDOMINTABLE DEDICATION (CAN CRAFT 4 LINE CARD) + 5 MORE GODSTAT"
+                            }
+                          ]
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "id": "block-1468",
+                    "sourceIds": ["block-1468"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "PARCHMENT (DESTINY OR LIFE)"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "list-block-1469",
+                    "sourceIds": [],
+                    "kind": "list",
+                    "ordered": false,
+                    "items": [
+                      [
+                        {
+                          "id": "block-1469",
+                          "sourceIds": ["block-1469"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "MANA STARVED CLASSES CAN LEAN DESTINY"
+                            }
+                          ]
+                        }
+                      ],
+                      [
+                        {
+                          "id": "block-1470",
+                          "sourceIds": ["block-1470"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "PRIMAL VIGOR/MAGIC ARMOR (CAN CRAFT 2 LINE CARD)"
+                            }
+                          ]
+                        }
+                      ],
+                      [
+                        {
+                          "id": "block-1471",
+                          "sourceIds": ["block-1471"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "PUNISHING/PROTECTED/INDOM (CAN CRAFT 4 LINE CARD)"
+                            }
+                          ]
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              ]
+            }
+          ],
+          [
+            {
+              "id": "block-1472",
+              "sourceIds": ["block-1472"],
+              "kind": "paragraph",
+              "content": [
+                {
+                  "text": "OPTION B: PRIMAL VIGOR (2-PIECE FOR +60 PVE ATTAC)"
+                }
+              ]
+            },
+            {
+              "id": "list-block-1473",
+              "sourceIds": [],
+              "kind": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "id": "block-1473",
+                    "sourceIds": ["block-1473"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "CHALICE"
                       }
                     ]
                   }

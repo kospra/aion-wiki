@@ -37,6 +37,22 @@
     }
   },
   {
+    "sourceId": "block-1462",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "about-the-source-and-author",
+      "blockIds": ["block-1462"]
+    }
+  },
+  {
+    "sourceId": "block-1463",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "about-the-source-and-author",
+      "blockIds": ["block-1463"]
+    }
+  },
+  {
     "sourceId": "block-0007",
     "disposition": "rendered",
     "primary": {

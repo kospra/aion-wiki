@@ -60,6 +60,55 @@
       ]
     },
     {
+      "id": "list-block-1462",
+      "sourceIds": [],
+      "kind": "list",
+      "ordered": false,
+      "items": [
+        [
+          {
+            "id": "block-1462",
+            "sourceIds": ["block-1462"],
+            "kind": "paragraph",
+            "content": [
+              {
+                "text": "Updated",
+                "strong": true,
+                "emphasis": true,
+                "highlight": "#ffff00"
+              },
+              {
+                "text": " "
+              },
+              {
+                "text": "Global Arcana 6-card set",
+                "strong": true,
+                "emphasis": true,
+                "underline": true,
+                "highlight": "#ffff00",
+                "href": "/articles/arcana-card-types-and-stat-pools"
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "id": "block-1463",
+            "sourceIds": ["block-1463"],
+            "kind": "paragraph",
+            "content": [
+              {
+                "text": "Some info still needs updating",
+                "strong": true,
+                "emphasis": true,
+                "highlight": "#ffff00"
+              }
+            ]
+          }
+        ]
+      ]
+    },
+    {
       "id": "block-0007",
       "sourceIds": ["block-0007"],
       "kind": "paragraph",
