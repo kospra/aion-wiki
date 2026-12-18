@@ -347,5 +347,80 @@
     "report": "content/source/changes/2026-12-17-1142.md",
     "baselineDigest": "59b63ce0132de5a2e872501f6ae2916c9b58fa35b54c7928c7bbe40eedc8a4ad",
     "pending": []
+  },
+  {
+    "capturedAt": "2026-12-18T11:19:39.427Z",
+    "fingerprints": {
+      "html": "e88aefd12bc27ee4a756fb3e228547844a8d0df8a7ac35e85c99e75a32243338"
+    },
+    "updateNote": null,
+    "blocks": 1389,
+    "figures": 94,
+    "nextBlock": 1474,
+    "nextFigure": 98,
+    "report": "content/source/changes/2026-12-18-1119.md",
+    "baselineDigest": "b044dd244e939b5f2af34959ea8e9fff85462d5a8c2da6362b5381bbac1e078e",
+    "pending": [
+      {
+        "sourceId": "block-1462",
+        "pageSlug": "about-the-source-and-author",
+        "reason": "A new list item that starts a list or changes level; place it by hand"
+      },
+      {
+        "sourceId": "block-1463",
+        "pageSlug": "about-the-source-and-author",
+        "reason": "Follows block-1462, which is not placed yet; place both by hand"
+      },
+      {
+        "sourceId": "block-1464",
+        "pageSlug": "five-card-and-eight-card-set-setups",
+        "reason": "A new list item that starts a list or changes level; place it by hand"
+      },
+      {
+        "sourceId": "block-1465",
+        "pageSlug": "five-card-and-eight-card-set-setups",
+        "reason": "A new list item that starts a list or changes level; place it by hand"
+      },
+      {
+        "sourceId": "block-1466",
+        "pageSlug": "five-card-and-eight-card-set-setups",
+        "reason": "Follows block-1465, which is not placed yet; place both by hand"
+      },
+      {
+        "sourceId": "block-1467",
+        "pageSlug": "five-card-and-eight-card-set-setups",
+        "reason": "Follows block-1466, which is not placed yet; place both by hand"
+      },
+      {
+        "sourceId": "block-1468",
+        "pageSlug": "five-card-and-eight-card-set-setups",
+        "reason": "Follows block-1467, which is not placed yet; place both by hand"
+      },
+      {
+        "sourceId": "block-1469",
+        "pageSlug": "five-card-and-eight-card-set-setups",
+        "reason": "Follows block-1468, which is not placed yet; place both by hand"
+      },
+      {
+        "sourceId": "block-1470",
+        "pageSlug": "five-card-and-eight-card-set-setups",
+        "reason": "Follows block-1469, which is not placed yet; place both by hand"
+      },
+      {
+        "sourceId": "block-1471",
+        "pageSlug": "five-card-and-eight-card-set-setups",
+        "reason": "Follows block-1470, which is not placed yet; place both by hand"
+      },
+      {
+        "sourceId": "block-1472",
+        "pageSlug": "five-card-and-eight-card-set-setups",
+        "reason": "Follows block-1471, which is not placed yet; place both by hand"
+      },
+      {
+        "sourceId": "block-1473",
+        "pageSlug": "five-card-and-eight-card-set-setups",
+        "reason": "Follows block-1472, which is not placed yet; place both by hand"
+      }
+    ]
   }
 ]

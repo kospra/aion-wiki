@@ -51,118 +51,12 @@
       "kind": "paragraph",
       "content": [
         {
-          "text": "Last Updated: 11/05/2026",
+          "text": "Last Updated: 12/17/2026",
           "strong": true,
           "emphasis": true,
           "underline": true,
           "highlight": "#ffff00"
         }
-      ]
-    },
-    {
-      "id": "block-1357",
-      "sourceIds": ["block-1357"],
-      "kind": "paragraph",
-      "content": [
-        {
-          "text": "*Update Notes",
-          "strong": true,
-          "emphasis": true,
-          "underline": true,
-          "highlight": "#ffff00"
-        },
-        {
-          "text": ": Currently testing Global Stat Efficiency values with AionLab, will update a Global version of",
-          "strong": true,
-          "emphasis": true,
-          "highlight": "#ffff00"
-        },
-        {
-          "text": " "
-        },
-        {
-          "text": "End-Game Damage Effeciency Numbers",
-          "strong": true,
-          "emphasis": true,
-          "underline": true,
-          "highlight": "#ffff00",
-          "href": "/articles/offensive-stat-values-and-attack-comparisons#block-1084"
-        }
-      ]
-    },
-    {
-      "id": "list-block-1358",
-      "sourceIds": [],
-      "kind": "list",
-      "ordered": false,
-      "items": [
-        [
-          {
-            "id": "block-1359",
-            "sourceIds": ["block-1359"],
-            "kind": "paragraph",
-            "content": [
-              {
-                "text": "Updated",
-                "strong": true,
-                "emphasis": true,
-                "highlight": "#ffff00"
-              },
-              {
-                "text": " "
-              },
-              {
-                "text": "Global Ludra Hard Caps",
-                "strong": true,
-                "emphasis": true,
-                "underline": true,
-                "highlight": "#ffff00",
-                "href": "/articles/raid-accuracy-and-critical-hit-requirements#block-0339"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "id": "block-1360",
-            "sourceIds": ["block-1360"],
-            "kind": "paragraph",
-            "content": [
-              {
-                "text": "Added First Clear Group DPS measurements for",
-                "strong": true,
-                "emphasis": true,
-                "highlight": "#ffff00"
-              },
-              {
-                "text": " "
-              },
-              {
-                "text": "Ludra Hard Global",
-                "strong": true,
-                "emphasis": true,
-                "underline": true,
-                "highlight": "#ffff00",
-                "href": "/articles/raid-accuracy-and-critical-hit-requirements#block-0339"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "id": "block-1434",
-            "sourceIds": ["block-1434"],
-            "kind": "paragraph",
-            "content": [
-              {
-                "text": "Quick Update note on Wings (new Abyssal Wings from Raid)",
-                "strong": true,
-                "emphasis": true,
-                "highlight": "#ffff00"
-              }
-            ]
-          }
-        ]
       ]
     },
     {

@@ -1467,7 +1467,7 @@
               "kind": "paragraph",
               "content": [
                 {
-                  "text": "PUNISHING"
+                  "text": "PUNISHING (4-PIECE)"
                 }
               ]
             },
@@ -1538,16 +1538,6 @@
         "items": [
           [
             {
-              "id": "block-1445",
-              "sourceIds": ["block-1445"],
-              "kind": "paragraph",
-              "content": [
-                {
-                  "text": "VIGOR"
-                }
-              ]
-            },
-            {
               "id": "list-block-1446",
               "sourceIds": [],
               "kind": "list",
@@ -1572,7 +1562,7 @@
                     "kind": "paragraph",
                     "content": [
                       {
-                        "text": "PARCHMENT (LIFE)"
+                        "text": "PARCHMENT"
                       }
                     ]
                   }

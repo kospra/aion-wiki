@@ -1,6 +1,6 @@
 {
   "fingerprints": {
-    "html": "79fbf396d1b9fbb2a416e456aa85afae1378fed2a7b91e52ec9625109b304b3d"
+    "html": "e88aefd12bc27ee4a756fb3e228547844a8d0df8a7ac35e85c99e75a32243338"
   },
   "blocks": [
     {
@@ -68,13 +68,13 @@
     {
       "id": "block-0005",
       "tag": "p",
-      "text": "Last Updated: 11/05/2026",
-      "numbers": ["11", "05", "2026"],
+      "text": "Last Updated: 12/17/2026",
+      "numbers": ["12", "17", "2026"],
       "figureIds": [],
       "links": [],
       "formatting": [
         {
-          "text": "Last Updated: 11/05/2026",
+          "text": "Last Updated: 12/17/2026",
           "start": 0,
           "end": 24,
           "strong": true,
@@ -85,56 +85,15 @@
       ]
     },
     {
-      "id": "block-1357",
-      "tag": "p",
-      "text": "*Update Notes: Currently testing Global Stat Efficiency values with AionLab, will update a Global version of End-Game Damage Effeciency Numbers",
-      "numbers": [],
-      "figureIds": [],
-      "links": [
-        {
-          "label": "End-Game Damage Effeciency Numbers",
-          "href": "#h.8kkulsluyy4n"
-        }
-      ],
-      "formatting": [
-        {
-          "text": "*Update Notes",
-          "start": 0,
-          "end": 13,
-          "strong": true,
-          "emphasis": true,
-          "underline": true,
-          "highlight": "#ffff00"
-        },
-        {
-          "text": ": Currently testing Global Stat Efficiency values with AionLab, will update a Global version of",
-          "start": 13,
-          "end": 108,
-          "strong": true,
-          "emphasis": true,
-          "highlight": "#ffff00"
-        },
-        {
-          "text": "End-Game Damage Effeciency Numbers",
-          "start": 109,
-          "end": 143,
-          "strong": true,
-          "emphasis": true,
-          "underline": true,
-          "highlight": "#ffff00"
-        }
-      ]
-    },
-    {
-      "id": "block-1359",
+      "id": "block-1462",
       "tag": "li",
-      "text": "Updated Global Ludra Hard Caps",
-      "numbers": [],
+      "text": "Updated Global Arcana 6-card set",
+      "numbers": ["6"],
       "figureIds": [],
       "links": [
         {
-          "label": "Global Ludra Hard Caps ",
-          "href": "#h.29zwyexbxbmm"
+          "label": "Global Arcana 6-card set",
+          "href": "#h.roq125ed2z1x"
         }
       ],
       "formatting": [
@@ -147,9 +106,9 @@
           "highlight": "#ffff00"
         },
         {
-          "text": "Global Ludra Hard Caps",
+          "text": "Global Arcana 6-card set",
           "start": 8,
-          "end": 30,
+          "end": 32,
           "strong": true,
           "emphasis": true,
           "underline": true,
@@ -160,51 +119,17 @@
       "level": 0
     },
     {
-      "id": "block-1360",
+      "id": "block-1463",
       "tag": "li",
-      "text": "Added First Clear Group DPS measurements for Ludra Hard Global",
-      "numbers": [],
-      "figureIds": [],
-      "links": [
-        {
-          "label": " Ludra Hard Global",
-          "href": "#h.29zwyexbxbmm"
-        }
-      ],
-      "formatting": [
-        {
-          "text": "Added First Clear Group DPS measurements for",
-          "start": 0,
-          "end": 44,
-          "strong": true,
-          "emphasis": true,
-          "highlight": "#ffff00"
-        },
-        {
-          "text": "Ludra Hard Global",
-          "start": 45,
-          "end": 62,
-          "strong": true,
-          "emphasis": true,
-          "underline": true,
-          "highlight": "#ffff00"
-        }
-      ],
-      "ordered": false,
-      "level": 0
-    },
-    {
-      "id": "block-1434",
-      "tag": "li",
-      "text": "Quick Update note on Wings (new Abyssal Wings from Raid)",
+      "text": "Some info still needs updating",
       "numbers": [],
       "figureIds": [],
       "links": [],
       "formatting": [
         {
-          "text": "Quick Update note on Wings (new Abyssal Wings from Raid)",
+          "text": "Some info still needs updating",
           "start": 0,
-          "end": 56,
+          "end": 30,
           "strong": true,
           "emphasis": true,
           "highlight": "#ffff00"
@@ -7805,8 +7730,8 @@
     {
       "id": "block-1440",
       "tag": "li",
-      "text": "PUNISHING",
-      "numbers": [],
+      "text": "PUNISHING (4-PIECE)",
+      "numbers": ["4"],
       "figureIds": [],
       "links": [],
       "formatting": [],
@@ -7858,9 +7783,9 @@
       "level": 1
     },
     {
-      "id": "block-1445",
+      "id": "block-1464",
       "tag": "li",
-      "text": "VIGOR",
+      "text": "OPTION A: NO SET (FOR MORE GODSTAT)",
       "numbers": [],
       "figureIds": [],
       "links": [],
@@ -7880,9 +7805,108 @@
       "level": 1
     },
     {
+      "id": "block-1465",
+      "tag": "li",
+      "text": "PRIMAL VIGOR (CAN CRAFT 2 LINE CARD)",
+      "numbers": ["2"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
+      "id": "block-1466",
+      "tag": "li",
+      "text": "PROTECTED SOUL (CAN CRAFT 4 LINE CARD) + 5 MORE GODSTAT",
+      "numbers": ["4", "5"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
+      "id": "block-1467",
+      "tag": "li",
+      "text": "INDOMINTABLE DEDICATION (CAN CRAFT 4 LINE CARD) + 5 MORE GODSTAT",
+      "numbers": ["4", "5"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
+      "id": "block-1468",
+      "tag": "li",
+      "text": "PARCHMENT (DESTINY OR LIFE)",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 1
+    },
+    {
+      "id": "block-1469",
+      "tag": "li",
+      "text": "MANA STARVED CLASSES CAN LEAN DESTINY",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
+      "id": "block-1470",
+      "tag": "li",
+      "text": "PRIMAL VIGOR/MAGIC ARMOR (CAN CRAFT 2 LINE CARD)",
+      "numbers": ["2"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
+      "id": "block-1471",
+      "tag": "li",
+      "text": "PUNISHING/PROTECTED/INDOM (CAN CRAFT 4 LINE CARD)",
+      "numbers": ["4"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
+      "id": "block-1472",
+      "tag": "li",
+      "text": "OPTION B: PRIMAL VIGOR (2-PIECE FOR +60 PVE ATTAC)",
+      "numbers": ["2", "60"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 0
+    },
+    {
+      "id": "block-1473",
+      "tag": "li",
+      "text": "CHALICE",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 1
+    },
+    {
       "id": "block-1447",
       "tag": "li",
-      "text": "PARCHMENT (LIFE)",
+      "text": "PARCHMENT",
       "numbers": [],
       "figureIds": [],
       "links": [],
