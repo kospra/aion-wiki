@@ -1437,12 +1437,14 @@
       {
         "id": "block-1438",
         "sourceIds": ["block-1438"],
-        "kind": "paragraph",
+        "kind": "heading",
         "content": [
           {
-            "text": "8-Card Setup - GLOBAL"
+            "text": "8-Card Setup - GLOBAL",
+            "highlight": "#ffff00"
           }
-        ]
+        ],
+        "level": 3
       },
       {
         "id": "block-1475",
@@ -1791,53 +1793,185 @@
                 ]
               ]
             }
-          ]
-        ]
-      },
-      {
-        "id": "list-block-1455",
-        "sourceIds": [],
-        "kind": "list",
-        "ordered": false,
-        "items": [
+          ],
           [
             {
-              "id": "block-1455",
-              "sourceIds": ["block-1455"],
+              "id": "block-1481",
+              "sourceIds": ["block-1481"],
               "kind": "paragraph",
               "content": [
                 {
-                  "text": "VIGOR"
+                  "text": "OPTION A: NO SET (FOR MORE GODSTAT)"
                 }
               ]
             },
             {
-              "id": "list-block-1456",
+              "id": "list-block-1482",
               "sourceIds": [],
               "kind": "list",
               "ordered": false,
               "items": [
                 [
                   {
-                    "id": "block-1456",
-                    "sourceIds": ["block-1456"],
+                    "id": "block-1482",
+                    "sourceIds": ["block-1482"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "CHALICE (TIME)"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "list-block-1483",
+                    "sourceIds": [],
+                    "kind": "list",
+                    "ordered": false,
+                    "items": [
+                      [
+                        {
+                          "id": "block-1483",
+                          "sourceIds": ["block-1483"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "PRIMAL VIGOR (CAN CRAFT 2 LINE CARD)"
+                            }
+                          ]
+                        }
+                      ],
+                      [
+                        {
+                          "id": "block-1484",
+                          "sourceIds": ["block-1484"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "PROTECTED SOUL (CAN CRAFT 4 LINE CARD) + 5 MORE GODSTAT"
+                            }
+                          ]
+                        }
+                      ],
+                      [
+                        {
+                          "id": "block-1485",
+                          "sourceIds": ["block-1485"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "INDOMINTABLE DEDICATION (CAN CRAFT 4 LINE CARD) + 5 MORE GODSTAT"
+                            }
+                          ]
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "id": "block-1486",
+                    "sourceIds": ["block-1486"],
                     "kind": "paragraph",
                     "content": [
                       {
                         "text": "MIRROR (ILLUSION)"
                       }
                     ]
+                  },
+                  {
+                    "id": "list-block-1487",
+                    "sourceIds": [],
+                    "kind": "list",
+                    "ordered": false,
+                    "items": [
+                      [
+                        {
+                          "id": "block-1487",
+                          "sourceIds": ["block-1487"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "PRIMAL VIGOR (CAN CRAFT 2 LINE CARD)"
+                            }
+                          ]
+                        }
+                      ],
+                      [
+                        {
+                          "id": "block-1488",
+                          "sourceIds": ["block-1488"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "PROTECTED SOUL (CAN CRAFT 4 LINE CARD) + 5 MORE GODSTAT"
+                            }
+                          ]
+                        }
+                      ]
+                    ]
                   }
-                ],
+                ]
+              ]
+            }
+          ],
+          [
+            {
+              "id": "block-1490",
+              "sourceIds": ["block-1490"],
+              "kind": "paragraph",
+              "content": [
+                {
+                  "text": "OPTION B: PRIMAL VIGOR (2-PIECE FOR +60 PVE ATTAC)"
+                }
+              ]
+            },
+            {
+              "id": "list-block-1455",
+              "sourceIds": [],
+              "kind": "list",
+              "ordered": false,
+              "items": [
                 [
                   {
-                    "id": "block-1457",
-                    "sourceIds": ["block-1457"],
+                    "id": "block-1455",
+                    "sourceIds": ["block-1455"],
                     "kind": "paragraph",
                     "content": [
                       {
-                        "text": "CHALICE (TIME)"
+                        "text": "VIGOR"
                       }
+                    ]
+                  },
+                  {
+                    "id": "list-block-1456",
+                    "sourceIds": [],
+                    "kind": "list",
+                    "ordered": false,
+                    "items": [
+                      [
+                        {
+                          "id": "block-1456",
+                          "sourceIds": ["block-1456"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "MIRROR (ILLUSION)"
+                            }
+                          ]
+                        }
+                      ],
+                      [
+                        {
+                          "id": "block-1457",
+                          "sourceIds": ["block-1457"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "CHALICE (TIME)"
+                            }
+                          ]
+                        }
+                      ]
                     ]
                   }
                 ]
