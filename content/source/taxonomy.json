@@ -5,8 +5,14 @@
     "title": "About the source and author",
     "firstBlock": "block-0001",
     "lastBlock": "block-1334",
-    "nonemptyBlocks": 26,
-    "figures": ["figure-001", "figure-002", "figure-095", "figure-096"]
+    "nonemptyBlocks": 25,
+    "figures": [
+      "figure-001",
+      "figure-002",
+      "figure-095",
+      "figure-096",
+      "figure-097"
+    ]
   },
   {
     "slug": "gear-anatomy-and-stat-layers",
@@ -104,7 +110,7 @@
     "title": "Raid Accuracy and Critical Hit requirements",
     "firstBlock": "block-0339",
     "lastBlock": "block-0364",
-    "nonemptyBlocks": 24,
+    "nonemptyBlocks": 19,
     "figures": []
   },
   {
@@ -247,8 +253,8 @@
     "chapter": 6,
     "title": "Five-card and eight-card set setups",
     "firstBlock": "block-0584",
-    "lastBlock": "block-0631",
-    "nonemptyBlocks": 39,
+    "lastBlock": "block-1494",
+    "nonemptyBlocks": 78,
     "figures": ["figure-065", "figure-066"]
   },
   {
@@ -336,7 +342,7 @@
     "title": "KR class wing rankings and positional FAQ",
     "firstBlock": "block-0951",
     "lastBlock": "block-1009",
-    "nonemptyBlocks": 40,
+    "nonemptyBlocks": 41,
     "figures": []
   },
   {

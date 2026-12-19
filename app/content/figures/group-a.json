@@ -36,6 +36,15 @@
     "alt": "Kanon’s character profile on a DPS rankings site, with Combat Power and this week’s best boss ranks by CP bracket"
   },
   {
+    "id": "figure-097",
+    "sourceId": "block-1437",
+    "sha256": "ca9f01a9c9735d2d41e085fd8c0cef64b5ec9fe4ed6b97a34e6ff7d44b4e9104",
+    "src": "/images/guide/ca9f01a9c9735d2d41e085fd8c0cef64b5ec9fe4ed6b97a34e6ff7d44b4e9104.png",
+    "width": 1220,
+    "height": 1134,
+    "alt": "Boss ranking records on a DPS rankings site, listing each dungeon’s bosses with rank, CP bracket and DPS"
+  },
+  {
     "id": "figure-003",
     "sourceId": "block-0029",
     "sha256": "3be28d830bce605572edb16056af378188996d3b4576d21a4c7faec6456cdfa2",

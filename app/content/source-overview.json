@@ -51,7 +51,7 @@
       "kind": "paragraph",
       "content": [
         {
-          "text": "Last Updated: 11/05/2026",
+          "text": "Last Updated: 12/17/2026",
           "strong": true,
           "emphasis": true,
           "underline": true,
@@ -60,72 +60,15 @@
       ]
     },
     {
-      "id": "block-1357",
-      "sourceIds": ["block-1357"],
-      "kind": "paragraph",
-      "content": [
-        {
-          "text": "*Update Notes",
-          "strong": true,
-          "emphasis": true,
-          "underline": true,
-          "highlight": "#ffff00"
-        },
-        {
-          "text": ": Currently testing Global Stat Efficiency values with AionLab, will update a Global version of",
-          "strong": true,
-          "emphasis": true,
-          "highlight": "#ffff00"
-        },
-        {
-          "text": " "
-        },
-        {
-          "text": "End-Game Damage Effeciency Numbers",
-          "strong": true,
-          "emphasis": true,
-          "underline": true,
-          "highlight": "#ffff00",
-          "href": "/articles/offensive-stat-values-and-attack-comparisons#block-1084"
-        }
-      ]
-    },
-    {
-      "id": "list-block-1358",
+      "id": "list-block-1462",
       "sourceIds": [],
       "kind": "list",
       "ordered": false,
       "items": [
         [
           {
-            "id": "block-1358",
-            "sourceIds": ["block-1358"],
-            "kind": "paragraph",
-            "content": [
-              {
-                "text": "Created",
-                "strong": true,
-                "emphasis": true,
-                "highlight": "#ffff00"
-              },
-              {
-                "text": " "
-              },
-              {
-                "text": "CH 12: Aulamus vs Kromede",
-                "strong": true,
-                "emphasis": true,
-                "underline": true,
-                "highlight": "#ffff00",
-                "href": "/articles/class-builds"
-              }
-            ]
-          }
-        ],
-        [
-          {
-            "id": "block-1359",
-            "sourceIds": ["block-1359"],
+            "id": "block-1462",
+            "sourceIds": ["block-1462"],
             "kind": "paragraph",
             "content": [
               {
@@ -138,38 +81,27 @@
                 "text": " "
               },
               {
-                "text": "Global Ludra Hard Caps",
+                "text": "Global Arcana 6-card set",
                 "strong": true,
                 "emphasis": true,
                 "underline": true,
                 "highlight": "#ffff00",
-                "href": "/articles/raid-accuracy-and-critical-hit-requirements#block-0339"
+                "href": "/articles/arcana-card-types-and-stat-pools"
               }
             ]
           }
         ],
         [
           {
-            "id": "block-1360",
-            "sourceIds": ["block-1360"],
+            "id": "block-1463",
+            "sourceIds": ["block-1463"],
             "kind": "paragraph",
             "content": [
               {
-                "text": "Added First Clear Group DPS measurements for",
+                "text": "Some info still needs updating",
                 "strong": true,
                 "emphasis": true,
                 "highlight": "#ffff00"
-              },
-              {
-                "text": " "
-              },
-              {
-                "text": "Ludra Hard Global",
-                "strong": true,
-                "emphasis": true,
-                "underline": true,
-                "highlight": "#ffff00",
-                "href": "/articles/raid-accuracy-and-critical-hit-requirements#block-0339"
               }
             ]
           }
@@ -317,7 +249,7 @@
       "kind": "paragraph",
       "content": [
         {
-          "text": "As of 11/8/06 I’ve hit Rank 1 across multiple fights across every CP bracket so far starting from 150~200 thru 225~250. My weekly and all-time rankings on Notmeter can be found here: "
+          "text": "As of 12/6/06 I’ve hit Rank 1 across multiple fights and CP brackets so far starting from 150~200 thru 275~300. My weekly and all-time rankings on Notmeter can be found here: "
         },
         {
           "text": "https://tinyurl.com/vtct49t2",
@@ -337,6 +269,12 @@
       "sourceIds": ["block-1362"],
       "kind": "figure",
       "figureId": "figure-096"
+    },
+    {
+      "id": "block-1437",
+      "sourceIds": ["block-1437"],
+      "kind": "figure",
+      "figureId": "figure-097"
     },
     {
       "id": "block-1333",

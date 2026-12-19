@@ -1,6 +1,6 @@
 {
   "fingerprints": {
-    "html": "f03b83b8dde7ec73bf8522582147af3eff5f57478d6c05fddd00f6450ebb46e0"
+    "html": "38a5fe304734885e52c3667e58bd00ece20f5d56391cf7612efc69c5133910ee"
   },
   "blocks": [
     {
@@ -68,13 +68,13 @@
     {
       "id": "block-0005",
       "tag": "p",
-      "text": "Last Updated: 11/05/2026",
-      "numbers": ["11", "05", "2026"],
+      "text": "Last Updated: 12/17/2026",
+      "numbers": ["12", "17", "2026"],
       "figureIds": [],
       "links": [],
       "formatting": [
         {
-          "text": "Last Updated: 11/05/2026",
+          "text": "Last Updated: 12/17/2026",
           "start": 0,
           "end": 24,
           "strong": true,
@@ -85,90 +85,15 @@
       ]
     },
     {
-      "id": "block-1357",
-      "tag": "p",
-      "text": "*Update Notes: Currently testing Global Stat Efficiency values with AionLab, will update a Global version of End-Game Damage Effeciency Numbers",
-      "numbers": [],
-      "figureIds": [],
-      "links": [
-        {
-          "label": "End-Game Damage Effeciency Numbers",
-          "href": "#h.8kkulsluyy4n"
-        }
-      ],
-      "formatting": [
-        {
-          "text": "*Update Notes",
-          "start": 0,
-          "end": 13,
-          "strong": true,
-          "emphasis": true,
-          "underline": true,
-          "highlight": "#ffff00"
-        },
-        {
-          "text": ": Currently testing Global Stat Efficiency values with AionLab, will update a Global version of",
-          "start": 13,
-          "end": 108,
-          "strong": true,
-          "emphasis": true,
-          "highlight": "#ffff00"
-        },
-        {
-          "text": "End-Game Damage Effeciency Numbers",
-          "start": 109,
-          "end": 143,
-          "strong": true,
-          "emphasis": true,
-          "underline": true,
-          "highlight": "#ffff00"
-        }
-      ]
-    },
-    {
-      "id": "block-1358",
+      "id": "block-1462",
       "tag": "li",
-      "text": "Created CH 12: Aulamus vs Kromede",
-      "numbers": ["12"],
+      "text": "Updated Global Arcana 6-card set",
+      "numbers": ["6"],
       "figureIds": [],
       "links": [
         {
-          "label": "CH 12: Aulamus vs Kromede",
-          "href": "#h.3g6woghc1yz1"
-        }
-      ],
-      "formatting": [
-        {
-          "text": "Created",
-          "start": 0,
-          "end": 7,
-          "strong": true,
-          "emphasis": true,
-          "highlight": "#ffff00"
-        },
-        {
-          "text": "CH 12: Aulamus vs Kromede",
-          "start": 8,
-          "end": 33,
-          "strong": true,
-          "emphasis": true,
-          "underline": true,
-          "highlight": "#ffff00"
-        }
-      ],
-      "ordered": false,
-      "level": 0
-    },
-    {
-      "id": "block-1359",
-      "tag": "li",
-      "text": "Updated Global Ludra Hard Caps",
-      "numbers": [],
-      "figureIds": [],
-      "links": [
-        {
-          "label": "Global Ludra Hard Caps ",
-          "href": "#h.29zwyexbxbmm"
+          "label": "Global Arcana 6-card set",
+          "href": "#h.roq125ed2z1x"
         }
       ],
       "formatting": [
@@ -181,9 +106,9 @@
           "highlight": "#ffff00"
         },
         {
-          "text": "Global Ludra Hard Caps",
+          "text": "Global Arcana 6-card set",
           "start": 8,
-          "end": 30,
+          "end": 32,
           "strong": true,
           "emphasis": true,
           "underline": true,
@@ -194,33 +119,19 @@
       "level": 0
     },
     {
-      "id": "block-1360",
+      "id": "block-1463",
       "tag": "li",
-      "text": "Added First Clear Group DPS measurements for Ludra Hard Global",
+      "text": "Some info still needs updating",
       "numbers": [],
       "figureIds": [],
-      "links": [
-        {
-          "label": " Ludra Hard Global",
-          "href": "#h.29zwyexbxbmm"
-        }
-      ],
+      "links": [],
       "formatting": [
         {
-          "text": "Added First Clear Group DPS measurements for",
+          "text": "Some info still needs updating",
           "start": 0,
-          "end": 44,
+          "end": 30,
           "strong": true,
           "emphasis": true,
-          "highlight": "#ffff00"
-        },
-        {
-          "text": "Ludra Hard Global",
-          "start": 45,
-          "end": 62,
-          "strong": true,
-          "emphasis": true,
-          "underline": true,
           "highlight": "#ffff00"
         }
       ],
@@ -455,8 +366,8 @@
     {
       "id": "block-1361",
       "tag": "p",
-      "text": "As of 11/8/06 I’ve hit Rank 1 across multiple fights across every CP bracket so far starting from 150~200 thru 225~250. My weekly and all-time rankings on Notmeter can be found here: https://tinyurl.com/vtct49t2",
-      "numbers": ["11", "8", "06", "1", "150", "200", "225", "250", "49", "2"],
+      "text": "As of 12/6/06 I’ve hit Rank 1 across multiple fights and CP brackets so far starting from 150~200 thru 275~300. My weekly and all-time rankings on Notmeter can be found here: https://tinyurl.com/vtct49t2",
+      "numbers": ["12", "6", "06", "1", "150", "200", "275", "300", "49", "2"],
       "figureIds": [],
       "links": [
         {
@@ -467,8 +378,8 @@
       "formatting": [
         {
           "text": "https://tinyurl.com/vtct49t2",
-          "start": 183,
-          "end": 211,
+          "start": 175,
+          "end": 203,
           "underline": true
         }
       ]
@@ -497,6 +408,15 @@
       "text": "",
       "numbers": [],
       "figureIds": ["figure-096"],
+      "links": [],
+      "formatting": []
+    },
+    {
+      "id": "block-1437",
+      "tag": "p",
+      "text": "",
+      "numbers": [],
+      "figureIds": ["figure-097"],
       "links": [],
       "formatting": []
     },
@@ -3519,17 +3439,17 @@
       "level": 0
     },
     {
-      "id": "block-1309",
+      "id": "block-1436",
       "tag": "li",
-      "text": "Precision (≈ 6%) *may not be needed b/c of new Global 50% crit cap, depends on Ludra caps",
-      "numbers": ["6", "50"],
+      "text": "Precision (≈ 6%)",
+      "numbers": ["6"],
       "figureIds": [],
       "links": [],
       "formatting": [
         {
-          "text": "≈ 6%) *may not be needed b/c of new Global 50% crit cap, depends on Ludra caps",
+          "text": "≈ 6%)",
           "start": 11,
-          "end": 89,
+          "end": 16,
           "emphasis": true
         }
       ],
@@ -4535,15 +4455,15 @@
     {
       "id": "block-0331",
       "tag": "p",
-      "text": "Important Note: Some classes may want to swap a line for a different stat, i.e. assassin would take Death instead of Space",
+      "text": "Important Note: Some classes may want to swap a line for a different stat",
       "numbers": [],
       "figureIds": [],
       "links": [],
       "formatting": [
         {
-          "text": "Important Note: Some classes may want to swap a line for a different stat, i.e. assassin would take Death instead of Space",
+          "text": "Important Note: Some classes may want to swap a line for a different stat",
           "start": 0,
-          "end": 122,
+          "end": 73,
           "strong": true,
           "highlight": "#f8f9fa"
         }
@@ -4804,89 +4724,6 @@
     {
       "id": "block-0350",
       "tag": "p",
-      "text": "",
-      "numbers": [],
-      "figureIds": [],
-      "links": [],
-      "formatting": []
-    },
-    {
-      "id": "block-1368",
-      "tag": "p",
-      "text": "First Clear Group (Failure Guild) avg DPS per person",
-      "numbers": [],
-      "figureIds": [],
-      "links": [],
-      "formatting": [
-        {
-          "text": "First Clear Group (Failure Guild) avg DPS per person",
-          "start": 0,
-          "end": 52,
-          "strong": true
-        }
-      ]
-    },
-    {
-      "id": "block-1369",
-      "tag": "li",
-      "text": "Boss 1 (Rahu): ≈ 123k",
-      "numbers": ["1", "123"],
-      "figureIds": [],
-      "links": [],
-      "formatting": [],
-      "ordered": false,
-      "level": 0
-    },
-    {
-      "id": "block-1370",
-      "tag": "li",
-      "text": "Boss 2 (Ketu): ≈ 108k",
-      "numbers": ["2", "108"],
-      "figureIds": [],
-      "links": [],
-      "formatting": [],
-      "ordered": false,
-      "level": 0
-    },
-    {
-      "id": "block-1371",
-      "tag": "li",
-      "text": "Ludra: ≈ 76k DPS with ≈ 2.5 minutes to spare",
-      "numbers": ["76", "2.5"],
-      "figureIds": [],
-      "links": [],
-      "formatting": [],
-      "ordered": false,
-      "level": 0
-    },
-    {
-      "id": "block-1372",
-      "tag": "p",
-      "text": "",
-      "numbers": [],
-      "figureIds": [],
-      "links": [],
-      "formatting": []
-    },
-    {
-      "id": "block-1373",
-      "tag": "p",
-      "text": "*Note: Failure spec’d heavily into defense/survivability, going as far as taking defensive stigmas at the cost of dmg",
-      "numbers": [],
-      "figureIds": [],
-      "links": [],
-      "formatting": [
-        {
-          "text": "*Note: Failure spec’d heavily into defense/survivability, going as far as taking defensive stigmas at the cost of dmg",
-          "start": 0,
-          "end": 117,
-          "emphasis": true
-        }
-      ]
-    },
-    {
-      "id": "block-1374",
-      "tag": "h3",
       "text": "",
       "numbers": [],
       "figureIds": [],
@@ -7611,7 +7448,7 @@
     {
       "id": "block-0607",
       "tag": "h3",
-      "text": "8-Card Setup",
+      "text": "8-Card Setup - TW/KR (GLOBAL BELOW)",
       "numbers": ["8"],
       "figureIds": [],
       "links": [],
@@ -7864,7 +7701,565 @@
       "formatting": []
     },
     {
+      "id": "block-1438",
+      "tag": "h3",
+      "text": "8-Card Setup - GLOBAL",
+      "numbers": ["8"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [
+        {
+          "text": "8-Card Setup - GLOBAL",
+          "start": 0,
+          "end": 21,
+          "highlight": "#ffff00"
+        }
+      ],
+      "anchor": "h.2x3r3wk9r90z"
+    },
+    {
       "id": "block-0631",
+      "tag": "p",
+      "text": "",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": []
+    },
+    {
+      "id": "block-1474",
+      "tag": "p",
+      "text": "",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": []
+    },
+    {
+      "id": "block-1475",
+      "tag": "p",
+      "text": "DOUBLE CHANCE SETUP",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [
+        {
+          "text": "DOUBLE CHANCE SETUP",
+          "start": 0,
+          "end": 19,
+          "strong": true
+        }
+      ]
+    },
+    {
+      "id": "block-1440",
+      "tag": "li",
+      "text": "PUNISHING (4-PIECE)",
+      "numbers": ["4"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 0
+    },
+    {
+      "id": "block-1441",
+      "tag": "li",
+      "text": "BELL (DESTRUCTION)",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 1
+    },
+    {
+      "id": "block-1442",
+      "tag": "li",
+      "text": "SCALES (DESTRUCTION, DESTINY)",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 1
+    },
+    {
+      "id": "block-1443",
+      "tag": "li",
+      "text": "COMPASS (DEATH)",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 1
+    },
+    {
+      "id": "block-1444",
+      "tag": "li",
+      "text": "MIRROR (WISDOM)",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 1
+    },
+    {
+      "id": "block-1476",
+      "tag": "p",
+      "text": "",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": []
+    },
+    {
+      "id": "block-1464",
+      "tag": "li",
+      "text": "OPTION A: NO SET (FOR MORE GODSTAT)",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 0
+    },
+    {
+      "id": "block-1446",
+      "tag": "li",
+      "text": "CHALICE (TIME)",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 1
+    },
+    {
+      "id": "block-1465",
+      "tag": "li",
+      "text": "PRIMAL VIGOR (CAN CRAFT 2 LINE CARD)",
+      "numbers": ["2"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
+      "id": "block-1466",
+      "tag": "li",
+      "text": "PROTECTED SOUL (CAN CRAFT 4 LINE CARD) + 5 MORE GODSTAT",
+      "numbers": ["4", "5"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
+      "id": "block-1467",
+      "tag": "li",
+      "text": "INDOMINTABLE DEDICATION (CAN CRAFT 4 LINE CARD) + 5 MORE GODSTAT",
+      "numbers": ["4", "5"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
+      "id": "block-1468",
+      "tag": "li",
+      "text": "PARCHMENT (DESTINY OR LIFE)",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 1
+    },
+    {
+      "id": "block-1469",
+      "tag": "li",
+      "text": "MANA STARVED CLASSES CAN LEAN DESTINY",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
+      "id": "block-1470",
+      "tag": "li",
+      "text": "PRIMAL VIGOR/MAGIC ARMOR (CAN CRAFT 2 LINE CARD)",
+      "numbers": ["2"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
+      "id": "block-1471",
+      "tag": "li",
+      "text": "PUNISHING/PROTECTED/INDOM (CAN CRAFT 4 LINE CARD)",
+      "numbers": ["4"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
+      "id": "block-1477",
+      "tag": "p",
+      "text": "",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": []
+    },
+    {
+      "id": "block-1472",
+      "tag": "li",
+      "text": "OPTION B: PRIMAL VIGOR (2-PIECE FOR +60 PVE ATTAC)",
+      "numbers": ["2", "60"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 0
+    },
+    {
+      "id": "block-1473",
+      "tag": "li",
+      "text": "CHALICE",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 1
+    },
+    {
+      "id": "block-1447",
+      "tag": "li",
+      "text": "PARCHMENT",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 1
+    },
+    {
+      "id": "block-1448",
+      "tag": "p",
+      "text": "",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": []
+    },
+    {
+      "id": "block-1478",
+      "tag": "p",
+      "text": "",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": []
+    },
+    {
+      "id": "block-1479",
+      "tag": "p",
+      "text": "CDR SETUP",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [
+        {
+          "text": "CDR SETUP",
+          "start": 0,
+          "end": 9,
+          "strong": true
+        }
+      ]
+    },
+    {
+      "id": "block-1450",
+      "tag": "li",
+      "text": "PUNISHING",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 0
+    },
+    {
+      "id": "block-1451",
+      "tag": "li",
+      "text": "BELL (DESTRUCTION)",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 1
+    },
+    {
+      "id": "block-1452",
+      "tag": "li",
+      "text": "SCALES (DESTRUCTION, DESTINY)",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 1
+    },
+    {
+      "id": "block-1453",
+      "tag": "li",
+      "text": "COMPASS (DEATH)",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 1
+    },
+    {
+      "id": "block-1454",
+      "tag": "li",
+      "text": "PARCHMENT (DESTINY)",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 1
+    },
+    {
+      "id": "block-1480",
+      "tag": "p",
+      "text": "",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": []
+    },
+    {
+      "id": "block-1481",
+      "tag": "li",
+      "text": "OPTION A: NO SET (FOR MORE GODSTAT)",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 0
+    },
+    {
+      "id": "block-1482",
+      "tag": "li",
+      "text": "CHALICE (TIME)",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 1
+    },
+    {
+      "id": "block-1483",
+      "tag": "li",
+      "text": "PRIMAL VIGOR (CAN CRAFT 2 LINE CARD)",
+      "numbers": ["2"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
+      "id": "block-1484",
+      "tag": "li",
+      "text": "PROTECTED SOUL (CAN CRAFT 4 LINE CARD) + 5 MORE GODSTAT",
+      "numbers": ["4", "5"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
+      "id": "block-1485",
+      "tag": "li",
+      "text": "INDOMINTABLE DEDICATION (CAN CRAFT 4 LINE CARD) + 5 MORE GODSTAT",
+      "numbers": ["4", "5"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
+      "id": "block-1486",
+      "tag": "li",
+      "text": "MIRROR (ILLUSION)",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 1
+    },
+    {
+      "id": "block-1487",
+      "tag": "li",
+      "text": "PRIMAL VIGOR (CAN CRAFT 2 LINE CARD)",
+      "numbers": ["2"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
+      "id": "block-1488",
+      "tag": "li",
+      "text": "PROTECTED SOUL (CAN CRAFT 4 LINE CARD) + 5 MORE GODSTAT",
+      "numbers": ["4", "5"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
+      "id": "block-1489",
+      "tag": "p",
+      "text": "",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": []
+    },
+    {
+      "id": "block-1490",
+      "tag": "li",
+      "text": "OPTION B: PRIMAL VIGOR (2-PIECE FOR +60 PVE ATTAC)",
+      "numbers": ["2", "60"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 0
+    },
+    {
+      "id": "block-1455",
+      "tag": "li",
+      "text": "VIGOR",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 1
+    },
+    {
+      "id": "block-1456",
+      "tag": "li",
+      "text": "MIRROR (ILLUSION)",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
+      "id": "block-1457",
+      "tag": "li",
+      "text": "CHALICE (TIME)",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
+      "id": "block-1458",
+      "tag": "p",
+      "text": "",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": []
+    },
+    {
+      "id": "block-1459",
+      "tag": "p",
+      "text": "",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": []
+    },
+    {
+      "id": "block-1491",
+      "tag": "p",
+      "text": "Option B is mainly for those who want to sit on their existing 2 cards temporarily since 4 are getting replaced by the Punishment set. The +60 PVE Attack bonus from Vigor is not multiplicative to Weapon Damage Boost% and Attack Increase% so the value is not as good as most people think it is, the extra Godstat and the ability to select all 4 lines make Option A better in the long run (in my opinion at least).",
+      "numbers": ["2", "4", "60", "4"],
+      "figureIds": [],
+      "links": [],
+      "formatting": []
+    },
+    {
+      "id": "block-1460",
+      "tag": "p",
+      "text": "",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": []
+    },
+    {
+      "id": "block-1492",
+      "tag": "p",
+      "text": "5% Restoration from Restoration’s 2-piece is also a negligible stat so go for whatever here. I do want to mention that Protected Soul is taken in Korea because the 4-piece passive has Weapon Damage Boost. If they add this stat to this card set later for Global, then Protected 2 piece now would be best so you can unlock the 4 piece passive when the next two Cards arrive…but this, in my opinion, is highly unlikely. I’m betting Protected Soul will NOT get Weapon Damage Boost % in our version.",
+      "numbers": ["5", "2", "4", "2", "4"],
+      "figureIds": [],
+      "links": [],
+      "formatting": []
+    },
+    {
+      "id": "block-1461",
+      "tag": "p",
+      "text": "",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": []
+    },
+    {
+      "id": "block-1493",
+      "tag": "p",
+      "text": "",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": []
+    },
+    {
+      "id": "block-1494",
       "tag": "p",
       "text": "",
       "numbers": [],
@@ -7892,7 +8287,7 @@
     {
       "id": "block-0633",
       "tag": "p",
-      "text": "Daevanion Boards resembles the Paragon Board from Diablo 4. You have 8 total boards and each tile you unlock gives you stats and or skill levels. Respecing points is nearly free so don’t sweat being locked into your tiles when you spend them.",
+      "text": "Daevanion Boards resemble the Paragon Board from Diablo 4. You have 8 total boards and each tile you unlock gives you stats and or skill levels. Respecing points is nearly free so don’t sweat being locked into your tiles when you spend them.",
       "numbers": ["4", "8"],
       "figureIds": [],
       "links": [],
@@ -9651,7 +10046,7 @@
     {
       "id": "block-0790",
       "tag": "p",
-      "text": "Wings can be upgraded or “Enhanced” up to a maximum of level 10 where the “Owned Effect” will increase. They can NOT be upgraded at Global launch though. At level 0, wings will not show all their stats. When enhancing a pair of wings to +1, an additional stat will become available…in the case of the Brawler Wings (Abyss Shop Wings), the tooltip will only show the “Owned Effects” at base level 0. Upon upgrading these wings, you get Weapon Damage Boost making these wings high value.",
+      "text": "In Asia (and most likely eventually in Global), Wings can be upgraded or “Enhanced” up to a maximum of level 10 where the “Owned Effect” will increase. They can NOT be upgraded at Global launch though. At level 0, wings will not show all their stats. When enhancing a pair of wings to +1, an additional stat will become available…in the case of the Brawler Wings (Abyss Shop Wings), the tooltip will only show the “Owned Effects” at base level 0. Upon upgrading these wings, you get Weapon Damage Boost making these wings high value.",
       "numbers": ["10", "0", "1", "0"],
       "figureIds": [],
       "links": [],
@@ -11596,13 +11991,21 @@
       ]
     },
     {
-      "id": "block-0954",
+      "id": "block-1435",
       "tag": "p",
-      "text": "",
+      "text": "Note: Global introduced new wings (Abyssal Wave Wings) from Ludra Raid. These are BIS for all classes currently.",
       "numbers": [],
       "figureIds": [],
       "links": [],
-      "formatting": []
+      "formatting": [
+        {
+          "text": "Note: Global introduced new wings (Abyssal Wave Wings) from Ludra Raid. These are BIS for all classes currently.",
+          "start": 0,
+          "end": 112,
+          "strong": true,
+          "highlight": "#f8f9fa"
+        }
+      ]
     },
     {
       "id": "block-0955",
@@ -16003,6 +16406,14 @@
       "src": "/images/guide/42a032ee0d495ef33324d8368f5cde5e81834c187f7025904680df3f70d6cb69.png",
       "width": 1223,
       "height": 1124
+    },
+    {
+      "id": "figure-097",
+      "sourceId": "block-1437",
+      "sha256": "ca9f01a9c9735d2d41e085fd8c0cef64b5ec9fe4ed6b97a34e6ff7d44b4e9104",
+      "src": "/images/guide/ca9f01a9c9735d2d41e085fd8c0cef64b5ec9fe4ed6b97a34e6ff7d44b4e9104.png",
+      "width": 1220,
+      "height": 1134
     },
     {
       "id": "figure-003",

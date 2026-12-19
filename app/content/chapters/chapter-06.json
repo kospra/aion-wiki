@@ -1111,7 +1111,7 @@
         "kind": "heading",
         "content": [
           {
-            "text": "8-Card Setup"
+            "text": "8-Card Setup - TW/KR (GLOBAL BELOW)"
           }
         ],
         "level": 3
@@ -1432,6 +1432,572 @@
               ]
             }
           ]
+        ]
+      },
+      {
+        "id": "block-1438",
+        "sourceIds": ["block-1438"],
+        "kind": "heading",
+        "content": [
+          {
+            "text": "8-Card Setup - GLOBAL",
+            "highlight": "#ffff00"
+          }
+        ],
+        "level": 3
+      },
+      {
+        "id": "block-1475",
+        "sourceIds": ["block-1475"],
+        "kind": "paragraph",
+        "content": [
+          {
+            "text": "DOUBLE CHANCE SETUP",
+            "strong": true
+          }
+        ]
+      },
+      {
+        "id": "list-block-1440",
+        "sourceIds": [],
+        "kind": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "id": "block-1440",
+              "sourceIds": ["block-1440"],
+              "kind": "paragraph",
+              "content": [
+                {
+                  "text": "PUNISHING (4-PIECE)"
+                }
+              ]
+            },
+            {
+              "id": "list-block-1441",
+              "sourceIds": [],
+              "kind": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "id": "block-1441",
+                    "sourceIds": ["block-1441"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "BELL (DESTRUCTION)"
+                      }
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "id": "block-1442",
+                    "sourceIds": ["block-1442"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "SCALES (DESTRUCTION, DESTINY)"
+                      }
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "id": "block-1443",
+                    "sourceIds": ["block-1443"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "COMPASS (DEATH)"
+                      }
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "id": "block-1444",
+                    "sourceIds": ["block-1444"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "MIRROR (WISDOM)"
+                      }
+                    ]
+                  }
+                ]
+              ]
+            }
+          ],
+          [
+            {
+              "id": "block-1464",
+              "sourceIds": ["block-1464"],
+              "kind": "paragraph",
+              "content": [
+                {
+                  "text": "OPTION A: NO SET (FOR MORE GODSTAT)"
+                }
+              ]
+            },
+            {
+              "id": "list-block-1446",
+              "sourceIds": [],
+              "kind": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "id": "block-1446",
+                    "sourceIds": ["block-1446"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "CHALICE (TIME)"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "list-block-1465",
+                    "sourceIds": [],
+                    "kind": "list",
+                    "ordered": false,
+                    "items": [
+                      [
+                        {
+                          "id": "block-1465",
+                          "sourceIds": ["block-1465"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "PRIMAL VIGOR (CAN CRAFT 2 LINE CARD)"
+                            }
+                          ]
+                        }
+                      ],
+                      [
+                        {
+                          "id": "block-1466",
+                          "sourceIds": ["block-1466"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "PROTECTED SOUL (CAN CRAFT 4 LINE CARD) + 5 MORE GODSTAT"
+                            }
+                          ]
+                        }
+                      ],
+                      [
+                        {
+                          "id": "block-1467",
+                          "sourceIds": ["block-1467"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "INDOMINTABLE DEDICATION (CAN CRAFT 4 LINE CARD) + 5 MORE GODSTAT"
+                            }
+                          ]
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "id": "block-1468",
+                    "sourceIds": ["block-1468"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "PARCHMENT (DESTINY OR LIFE)"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "list-block-1469",
+                    "sourceIds": [],
+                    "kind": "list",
+                    "ordered": false,
+                    "items": [
+                      [
+                        {
+                          "id": "block-1469",
+                          "sourceIds": ["block-1469"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "MANA STARVED CLASSES CAN LEAN DESTINY"
+                            }
+                          ]
+                        }
+                      ],
+                      [
+                        {
+                          "id": "block-1470",
+                          "sourceIds": ["block-1470"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "PRIMAL VIGOR/MAGIC ARMOR (CAN CRAFT 2 LINE CARD)"
+                            }
+                          ]
+                        }
+                      ],
+                      [
+                        {
+                          "id": "block-1471",
+                          "sourceIds": ["block-1471"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "PUNISHING/PROTECTED/INDOM (CAN CRAFT 4 LINE CARD)"
+                            }
+                          ]
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              ]
+            }
+          ],
+          [
+            {
+              "id": "block-1472",
+              "sourceIds": ["block-1472"],
+              "kind": "paragraph",
+              "content": [
+                {
+                  "text": "OPTION B: PRIMAL VIGOR (2-PIECE FOR +60 PVE ATTAC)"
+                }
+              ]
+            },
+            {
+              "id": "list-block-1473",
+              "sourceIds": [],
+              "kind": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "id": "block-1473",
+                    "sourceIds": ["block-1473"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "CHALICE"
+                      }
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "id": "block-1447",
+                    "sourceIds": ["block-1447"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "PARCHMENT"
+                      }
+                    ]
+                  }
+                ]
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "id": "block-1479",
+        "sourceIds": ["block-1479"],
+        "kind": "paragraph",
+        "content": [
+          {
+            "text": "CDR SETUP",
+            "strong": true
+          }
+        ]
+      },
+      {
+        "id": "list-block-1450",
+        "sourceIds": [],
+        "kind": "list",
+        "ordered": false,
+        "items": [
+          [
+            {
+              "id": "block-1450",
+              "sourceIds": ["block-1450"],
+              "kind": "paragraph",
+              "content": [
+                {
+                  "text": "PUNISHING"
+                }
+              ]
+            },
+            {
+              "id": "list-block-1451",
+              "sourceIds": [],
+              "kind": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "id": "block-1451",
+                    "sourceIds": ["block-1451"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "BELL (DESTRUCTION)"
+                      }
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "id": "block-1452",
+                    "sourceIds": ["block-1452"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "SCALES (DESTRUCTION, DESTINY)"
+                      }
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "id": "block-1453",
+                    "sourceIds": ["block-1453"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "COMPASS (DEATH)"
+                      }
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "id": "block-1454",
+                    "sourceIds": ["block-1454"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "PARCHMENT (DESTINY)"
+                      }
+                    ]
+                  }
+                ]
+              ]
+            }
+          ],
+          [
+            {
+              "id": "block-1481",
+              "sourceIds": ["block-1481"],
+              "kind": "paragraph",
+              "content": [
+                {
+                  "text": "OPTION A: NO SET (FOR MORE GODSTAT)"
+                }
+              ]
+            },
+            {
+              "id": "list-block-1482",
+              "sourceIds": [],
+              "kind": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "id": "block-1482",
+                    "sourceIds": ["block-1482"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "CHALICE (TIME)"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "list-block-1483",
+                    "sourceIds": [],
+                    "kind": "list",
+                    "ordered": false,
+                    "items": [
+                      [
+                        {
+                          "id": "block-1483",
+                          "sourceIds": ["block-1483"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "PRIMAL VIGOR (CAN CRAFT 2 LINE CARD)"
+                            }
+                          ]
+                        }
+                      ],
+                      [
+                        {
+                          "id": "block-1484",
+                          "sourceIds": ["block-1484"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "PROTECTED SOUL (CAN CRAFT 4 LINE CARD) + 5 MORE GODSTAT"
+                            }
+                          ]
+                        }
+                      ],
+                      [
+                        {
+                          "id": "block-1485",
+                          "sourceIds": ["block-1485"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "INDOMINTABLE DEDICATION (CAN CRAFT 4 LINE CARD) + 5 MORE GODSTAT"
+                            }
+                          ]
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                [
+                  {
+                    "id": "block-1486",
+                    "sourceIds": ["block-1486"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "MIRROR (ILLUSION)"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "list-block-1487",
+                    "sourceIds": [],
+                    "kind": "list",
+                    "ordered": false,
+                    "items": [
+                      [
+                        {
+                          "id": "block-1487",
+                          "sourceIds": ["block-1487"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "PRIMAL VIGOR (CAN CRAFT 2 LINE CARD)"
+                            }
+                          ]
+                        }
+                      ],
+                      [
+                        {
+                          "id": "block-1488",
+                          "sourceIds": ["block-1488"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "PROTECTED SOUL (CAN CRAFT 4 LINE CARD) + 5 MORE GODSTAT"
+                            }
+                          ]
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              ]
+            }
+          ],
+          [
+            {
+              "id": "block-1490",
+              "sourceIds": ["block-1490"],
+              "kind": "paragraph",
+              "content": [
+                {
+                  "text": "OPTION B: PRIMAL VIGOR (2-PIECE FOR +60 PVE ATTAC)"
+                }
+              ]
+            },
+            {
+              "id": "list-block-1455",
+              "sourceIds": [],
+              "kind": "list",
+              "ordered": false,
+              "items": [
+                [
+                  {
+                    "id": "block-1455",
+                    "sourceIds": ["block-1455"],
+                    "kind": "paragraph",
+                    "content": [
+                      {
+                        "text": "VIGOR"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "list-block-1456",
+                    "sourceIds": [],
+                    "kind": "list",
+                    "ordered": false,
+                    "items": [
+                      [
+                        {
+                          "id": "block-1456",
+                          "sourceIds": ["block-1456"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "MIRROR (ILLUSION)"
+                            }
+                          ]
+                        }
+                      ],
+                      [
+                        {
+                          "id": "block-1457",
+                          "sourceIds": ["block-1457"],
+                          "kind": "paragraph",
+                          "content": [
+                            {
+                              "text": "CHALICE (TIME)"
+                            }
+                          ]
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "id": "block-1491",
+        "sourceIds": ["block-1491"],
+        "kind": "paragraph",
+        "content": [
+          {
+            "text": "Option B is mainly for those who want to sit on their existing 2 cards temporarily since 4 are getting replaced by the Punishment set. The +60 PVE Attack bonus from Vigor is not multiplicative to Weapon Damage Boost% and Attack Increase% so the value is not as good as most people think it is, the extra Godstat and the ability to select all 4 lines make Option A better in the long run (in my opinion at least)."
+          }
+        ]
+      },
+      {
+        "id": "block-1492",
+        "sourceIds": ["block-1492"],
+        "kind": "paragraph",
+        "content": [
+          {
+            "text": "5% Restoration from Restoration’s 2-piece is also a negligible stat so go for whatever here. I do want to mention that Protected Soul is taken in Korea because the 4-piece passive has Weapon Damage Boost. If they add this stat to this card set later for Global, then Protected 2 piece now would be best so you can unlock the 4 piece passive when the next two Cards arrive…but this, in my opinion, is highly unlikely. I’m betting Protected Soul will NOT get Weapon Damage Boost % in our version."
+          }
         ]
       }
     ]

@@ -291,5 +291,89 @@
     "report": "content/source/changes/2026-11-12-1346.md",
     "baselineDigest": "fa0b3a84c5b5776f3ce8480f7524ea55963944a587bc27942559272e86371060",
     "pending": []
+  },
+  {
+    "capturedAt": "2026-11-20T14:01:08.532Z",
+    "fingerprints": {
+      "html": "c15d248f5b431ae3c1bbb57b0c87e6164f90312fdffddb6245349957d7ae0d22"
+    },
+    "updateNote": "*Update Notes: Currently testing Global Stat Efficiency values with AionLab, will update a Global version of End-Game Damage Effeciency Numbers",
+    "blocks": 1364,
+    "figures": 93,
+    "nextBlock": 1436,
+    "nextFigure": 97,
+    "report": "content/source/changes/2026-11-20-1401.md",
+    "baselineDigest": "830e002a453cdbf0e67962739a3228ef3b1b6bf416ad33bde41705efa02d3372",
+    "pending": []
+  },
+  {
+    "capturedAt": "2026-11-23T15:58:56.988Z",
+    "fingerprints": {
+      "html": "3c66eabe24073e03c189477813a547fcb68fdd27839ecc6ce899fc14fc7d346c"
+    },
+    "updateNote": "*Update Notes: Currently testing Global Stat Efficiency values with AionLab, will update a Global version of End-Game Damage Effeciency Numbers",
+    "blocks": 1357,
+    "figures": 93,
+    "nextBlock": 1437,
+    "nextFigure": 97,
+    "report": "content/source/changes/2026-11-23-1558.md",
+    "baselineDigest": "f9255d2c083a2c9ca80f210b20f36d37238e4ea1b29f8c1167b60252b41b0978",
+    "pending": []
+  },
+  {
+    "capturedAt": "2026-12-07T17:00:50.712Z",
+    "fingerprints": {
+      "html": "18631c955749bcdafc61b7d02f5d76dccc223db31c122dd7d84e839ad4628d51"
+    },
+    "updateNote": "*Update Notes: Currently testing Global Stat Efficiency values with AionLab, will update a Global version of End-Game Damage Effeciency Numbers",
+    "blocks": 1358,
+    "figures": 94,
+    "nextBlock": 1438,
+    "nextFigure": 98,
+    "report": "content/source/changes/2026-12-07-1700.md",
+    "baselineDigest": "ce6faa6537563ab2fa964c0d022c1e436324033be80909984aab81175480208c",
+    "pending": []
+  },
+  {
+    "capturedAt": "2026-12-17T11:42:01.528Z",
+    "fingerprints": {
+      "html": "79fbf396d1b9fbb2a416e456aa85afae1378fed2a7b91e52ec9625109b304b3d"
+    },
+    "updateNote": "*Update Notes: Currently testing Global Stat Efficiency values with AionLab, will update a Global version of End-Game Damage Effeciency Numbers",
+    "blocks": 1382,
+    "figures": 94,
+    "nextBlock": 1462,
+    "nextFigure": 98,
+    "report": "content/source/changes/2026-12-17-1142.md",
+    "baselineDigest": "59b63ce0132de5a2e872501f6ae2916c9b58fa35b54c7928c7bbe40eedc8a4ad",
+    "pending": []
+  },
+  {
+    "capturedAt": "2026-12-18T11:19:39.427Z",
+    "fingerprints": {
+      "html": "e88aefd12bc27ee4a756fb3e228547844a8d0df8a7ac35e85c99e75a32243338"
+    },
+    "updateNote": null,
+    "blocks": 1389,
+    "figures": 94,
+    "nextBlock": 1474,
+    "nextFigure": 98,
+    "report": "content/source/changes/2026-12-18-1119.md",
+    "baselineDigest": "b044dd244e939b5f2af34959ea8e9fff85462d5a8c2da6362b5381bbac1e078e",
+    "pending": []
+  },
+  {
+    "capturedAt": "2026-12-19T10:47:08.962Z",
+    "fingerprints": {
+      "html": "38a5fe304734885e52c3667e58bd00ece20f5d56391cf7612efc69c5133910ee"
+    },
+    "updateNote": null,
+    "blocks": 1408,
+    "figures": 94,
+    "nextBlock": 1495,
+    "nextFigure": 98,
+    "report": "content/source/changes/2026-12-19-1047.md",
+    "baselineDigest": "08089838147ed61ad01480b42e31a223c10bc453fdf1152c2131bf5b7a0f6331",
+    "pending": []
   }
 ]

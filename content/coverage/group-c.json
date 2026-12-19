@@ -880,7 +880,384 @@
     "reason": "Empty document spacing is normalized by article layout."
   },
   {
+    "sourceId": "block-1438",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1438"]
+    }
+  },
+  {
     "sourceId": "block-0631",
+    "disposition": "layout-only",
+    "reason": "Empty document spacing is normalized by article layout."
+  },
+  {
+    "sourceId": "block-1474",
+    "disposition": "layout-only",
+    "reason": "Empty document spacing is normalized by article layout."
+  },
+  {
+    "sourceId": "block-1475",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1475"]
+    }
+  },
+  {
+    "sourceId": "block-1440",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1440"]
+    }
+  },
+  {
+    "sourceId": "block-1441",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1441"]
+    }
+  },
+  {
+    "sourceId": "block-1442",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1442"]
+    }
+  },
+  {
+    "sourceId": "block-1443",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1443"]
+    }
+  },
+  {
+    "sourceId": "block-1444",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1444"]
+    }
+  },
+  {
+    "sourceId": "block-1476",
+    "disposition": "layout-only",
+    "reason": "Empty document spacing is normalized by article layout."
+  },
+  {
+    "sourceId": "block-1464",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1464"]
+    }
+  },
+  {
+    "sourceId": "block-1446",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1446"]
+    }
+  },
+  {
+    "sourceId": "block-1465",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1465"]
+    }
+  },
+  {
+    "sourceId": "block-1466",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1466"]
+    }
+  },
+  {
+    "sourceId": "block-1467",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1467"]
+    }
+  },
+  {
+    "sourceId": "block-1468",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1468"]
+    }
+  },
+  {
+    "sourceId": "block-1469",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1469"]
+    }
+  },
+  {
+    "sourceId": "block-1470",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1470"]
+    }
+  },
+  {
+    "sourceId": "block-1471",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1471"]
+    }
+  },
+  {
+    "sourceId": "block-1477",
+    "disposition": "layout-only",
+    "reason": "Empty document spacing is normalized by article layout."
+  },
+  {
+    "sourceId": "block-1472",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1472"]
+    }
+  },
+  {
+    "sourceId": "block-1473",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1473"]
+    }
+  },
+  {
+    "sourceId": "block-1447",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1447"]
+    }
+  },
+  {
+    "sourceId": "block-1448",
+    "disposition": "layout-only",
+    "reason": "Empty document spacing is normalized by article layout."
+  },
+  {
+    "sourceId": "block-1478",
+    "disposition": "layout-only",
+    "reason": "Empty document spacing is normalized by article layout."
+  },
+  {
+    "sourceId": "block-1479",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1479"]
+    }
+  },
+  {
+    "sourceId": "block-1450",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1450"]
+    }
+  },
+  {
+    "sourceId": "block-1451",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1451"]
+    }
+  },
+  {
+    "sourceId": "block-1452",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1452"]
+    }
+  },
+  {
+    "sourceId": "block-1453",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1453"]
+    }
+  },
+  {
+    "sourceId": "block-1454",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1454"]
+    }
+  },
+  {
+    "sourceId": "block-1480",
+    "disposition": "layout-only",
+    "reason": "Empty document spacing is normalized by article layout."
+  },
+  {
+    "sourceId": "block-1481",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1481"]
+    }
+  },
+  {
+    "sourceId": "block-1482",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1482"]
+    }
+  },
+  {
+    "sourceId": "block-1483",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1483"]
+    }
+  },
+  {
+    "sourceId": "block-1484",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1484"]
+    }
+  },
+  {
+    "sourceId": "block-1485",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1485"]
+    }
+  },
+  {
+    "sourceId": "block-1486",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1486"]
+    }
+  },
+  {
+    "sourceId": "block-1487",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1487"]
+    }
+  },
+  {
+    "sourceId": "block-1488",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1488"]
+    }
+  },
+  {
+    "sourceId": "block-1489",
+    "disposition": "layout-only",
+    "reason": "Empty document spacing is normalized by article layout."
+  },
+  {
+    "sourceId": "block-1490",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1490"]
+    }
+  },
+  {
+    "sourceId": "block-1455",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1455"]
+    }
+  },
+  {
+    "sourceId": "block-1456",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1456"]
+    }
+  },
+  {
+    "sourceId": "block-1457",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1457"]
+    }
+  },
+  {
+    "sourceId": "block-1458",
+    "disposition": "layout-only",
+    "reason": "Empty document spacing is normalized by article layout."
+  },
+  {
+    "sourceId": "block-1459",
+    "disposition": "layout-only",
+    "reason": "Empty document spacing is normalized by article layout."
+  },
+  {
+    "sourceId": "block-1491",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1491"]
+    }
+  },
+  {
+    "sourceId": "block-1460",
+    "disposition": "layout-only",
+    "reason": "Empty document spacing is normalized by article layout."
+  },
+  {
+    "sourceId": "block-1492",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1492"]
+    }
+  },
+  {
+    "sourceId": "block-1461",
+    "disposition": "layout-only",
+    "reason": "Empty document spacing is normalized by article layout."
+  },
+  {
+    "sourceId": "block-1493",
+    "disposition": "layout-only",
+    "reason": "Empty document spacing is normalized by article layout."
+  },
+  {
+    "sourceId": "block-1494",
     "disposition": "layout-only",
     "reason": "Empty document spacing is normalized by article layout."
   },
@@ -3336,9 +3713,12 @@
     }
   },
   {
-    "sourceId": "block-0954",
-    "disposition": "layout-only",
-    "reason": "Empty document spacing is normalized by article layout."
+    "sourceId": "block-1435",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "kr-class-wing-rankings-and-positional-faq",
+      "blockIds": ["block-1435"]
+    }
   },
   {
     "sourceId": "block-0955",
