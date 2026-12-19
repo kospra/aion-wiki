@@ -893,11 +893,16 @@
     "reason": "Empty document spacing is normalized by article layout."
   },
   {
-    "sourceId": "block-1439",
+    "sourceId": "block-1474",
+    "disposition": "layout-only",
+    "reason": "Empty document spacing is normalized by article layout."
+  },
+  {
+    "sourceId": "block-1475",
     "disposition": "rendered",
     "primary": {
       "pageSlug": "five-card-and-eight-card-set-setups",
-      "blockIds": ["block-1439"]
+      "blockIds": ["block-1475"]
     }
   },
   {
@@ -939,6 +944,11 @@
       "pageSlug": "five-card-and-eight-card-set-setups",
       "blockIds": ["block-1444"]
     }
+  },
+  {
+    "sourceId": "block-1476",
+    "disposition": "layout-only",
+    "reason": "Empty document spacing is normalized by article layout."
   },
   {
     "sourceId": "block-1464",
@@ -1013,6 +1023,11 @@
     }
   },
   {
+    "sourceId": "block-1477",
+    "disposition": "layout-only",
+    "reason": "Empty document spacing is normalized by article layout."
+  },
+  {
     "sourceId": "block-1472",
     "disposition": "rendered",
     "primary": {
@@ -1042,11 +1057,16 @@
     "reason": "Empty document spacing is normalized by article layout."
   },
   {
-    "sourceId": "block-1449",
+    "sourceId": "block-1478",
+    "disposition": "layout-only",
+    "reason": "Empty document spacing is normalized by article layout."
+  },
+  {
+    "sourceId": "block-1479",
     "disposition": "rendered",
     "primary": {
       "pageSlug": "five-card-and-eight-card-set-setups",
-      "blockIds": ["block-1449"]
+      "blockIds": ["block-1479"]
     }
   },
   {
@@ -1090,6 +1110,16 @@
     }
   },
   {
+    "sourceId": "block-1480",
+    "disposition": "layout-only",
+    "reason": "Empty document spacing is normalized by article layout."
+  },
+  {
+    "sourceId": "block-1489",
+    "disposition": "layout-only",
+    "reason": "Empty document spacing is normalized by article layout."
+  },
+  {
     "sourceId": "block-1455",
     "disposition": "rendered",
     "primary": {
@@ -1124,12 +1154,38 @@
     "reason": "Empty document spacing is normalized by article layout."
   },
   {
+    "sourceId": "block-1491",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1491"]
+    }
+  },
+  {
     "sourceId": "block-1460",
     "disposition": "layout-only",
     "reason": "Empty document spacing is normalized by article layout."
   },
   {
+    "sourceId": "block-1492",
+    "disposition": "rendered",
+    "primary": {
+      "pageSlug": "five-card-and-eight-card-set-setups",
+      "blockIds": ["block-1492"]
+    }
+  },
+  {
     "sourceId": "block-1461",
+    "disposition": "layout-only",
+    "reason": "Empty document spacing is normalized by article layout."
+  },
+  {
+    "sourceId": "block-1493",
+    "disposition": "layout-only",
+    "reason": "Empty document spacing is normalized by article layout."
+  },
+  {
+    "sourceId": "block-1494",
     "disposition": "layout-only",
     "reason": "Empty document spacing is normalized by article layout."
   },

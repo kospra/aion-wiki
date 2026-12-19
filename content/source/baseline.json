@@ -1,6 +1,6 @@
 {
   "fingerprints": {
-    "html": "e88aefd12bc27ee4a756fb3e228547844a8d0df8a7ac35e85c99e75a32243338"
+    "html": "38a5fe304734885e52c3667e58bd00ece20f5d56391cf7612efc69c5133910ee"
   },
   "blocks": [
     {
@@ -7702,12 +7702,20 @@
     },
     {
       "id": "block-1438",
-      "tag": "p",
+      "tag": "h3",
       "text": "8-Card Setup - GLOBAL",
       "numbers": ["8"],
       "figureIds": [],
       "links": [],
-      "formatting": []
+      "formatting": [
+        {
+          "text": "8-Card Setup - GLOBAL",
+          "start": 0,
+          "end": 21,
+          "highlight": "#ffff00"
+        }
+      ],
+      "anchor": "h.2x3r3wk9r90z"
     },
     {
       "id": "block-0631",
@@ -7719,13 +7727,29 @@
       "formatting": []
     },
     {
-      "id": "block-1439",
+      "id": "block-1474",
       "tag": "p",
-      "text": "OPTION 1 (DOUBLE CHANCE)",
-      "numbers": ["1"],
+      "text": "",
+      "numbers": [],
       "figureIds": [],
       "links": [],
       "formatting": []
+    },
+    {
+      "id": "block-1475",
+      "tag": "p",
+      "text": "DOUBLE CHANCE SETUP",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [
+        {
+          "text": "DOUBLE CHANCE SETUP",
+          "start": 0,
+          "end": 19,
+          "strong": true
+        }
+      ]
     },
     {
       "id": "block-1440",
@@ -7781,6 +7805,15 @@
       "formatting": [],
       "ordered": false,
       "level": 1
+    },
+    {
+      "id": "block-1476",
+      "tag": "p",
+      "text": "",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": []
     },
     {
       "id": "block-1464",
@@ -7882,6 +7915,15 @@
       "level": 2
     },
     {
+      "id": "block-1477",
+      "tag": "p",
+      "text": "",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": []
+    },
+    {
       "id": "block-1472",
       "tag": "li",
       "text": "OPTION B: PRIMAL VIGOR (2-PIECE FOR +60 PVE ATTAC)",
@@ -7924,13 +7966,29 @@
       "formatting": []
     },
     {
-      "id": "block-1449",
+      "id": "block-1478",
       "tag": "p",
-      "text": "OPTION 2 (CDR)",
-      "numbers": ["2"],
+      "text": "",
+      "numbers": [],
       "figureIds": [],
       "links": [],
       "formatting": []
+    },
+    {
+      "id": "block-1479",
+      "tag": "p",
+      "text": "CDR SETUP",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [
+        {
+          "text": "CDR SETUP",
+          "start": 0,
+          "end": 9,
+          "strong": true
+        }
+      ]
     },
     {
       "id": "block-1450",
@@ -7988,9 +8046,18 @@
       "level": 1
     },
     {
-      "id": "block-1455",
+      "id": "block-1480",
+      "tag": "p",
+      "text": "",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": []
+    },
+    {
+      "id": "block-1481",
       "tag": "li",
-      "text": "VIGOR",
+      "text": "OPTION A: NO SET (FOR MORE GODSTAT)",
       "numbers": [],
       "figureIds": [],
       "links": [],
@@ -7999,7 +8066,51 @@
       "level": 0
     },
     {
-      "id": "block-1456",
+      "id": "block-1482",
+      "tag": "li",
+      "text": "CHALICE (TIME)",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 1
+    },
+    {
+      "id": "block-1483",
+      "tag": "li",
+      "text": "PRIMAL VIGOR (CAN CRAFT 2 LINE CARD)",
+      "numbers": ["2"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
+      "id": "block-1484",
+      "tag": "li",
+      "text": "PROTECTED SOUL (CAN CRAFT 4 LINE CARD) + 5 MORE GODSTAT",
+      "numbers": ["4", "5"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
+      "id": "block-1485",
+      "tag": "li",
+      "text": "INDOMINTABLE DEDICATION (CAN CRAFT 4 LINE CARD) + 5 MORE GODSTAT",
+      "numbers": ["4", "5"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
+      "id": "block-1486",
       "tag": "li",
       "text": "MIRROR (ILLUSION)",
       "numbers": [],
@@ -8010,6 +8121,70 @@
       "level": 1
     },
     {
+      "id": "block-1487",
+      "tag": "li",
+      "text": "PRIMAL VIGOR (CAN CRAFT 2 LINE CARD)",
+      "numbers": ["2"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
+      "id": "block-1488",
+      "tag": "li",
+      "text": "PROTECTED SOUL (CAN CRAFT 4 LINE CARD) + 5 MORE GODSTAT",
+      "numbers": ["4", "5"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
+      "id": "block-1489",
+      "tag": "p",
+      "text": "",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": []
+    },
+    {
+      "id": "block-1490",
+      "tag": "li",
+      "text": "OPTION B: PRIMAL VIGOR (2-PIECE FOR +60 PVE ATTAC)",
+      "numbers": ["2", "60"],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 0
+    },
+    {
+      "id": "block-1455",
+      "tag": "li",
+      "text": "VIGOR",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 1
+    },
+    {
+      "id": "block-1456",
+      "tag": "li",
+      "text": "MIRROR (ILLUSION)",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": [],
+      "ordered": false,
+      "level": 2
+    },
+    {
       "id": "block-1457",
       "tag": "li",
       "text": "CHALICE (TIME)",
@@ -8018,7 +8193,7 @@
       "links": [],
       "formatting": [],
       "ordered": false,
-      "level": 1
+      "level": 2
     },
     {
       "id": "block-1458",
@@ -8039,6 +8214,15 @@
       "formatting": []
     },
     {
+      "id": "block-1491",
+      "tag": "p",
+      "text": "Option B is mainly for those who want to sit on their existing 2 cards temporarily since 4 are getting replaced by the Punishment set. The +60 PVE Attack bonus from Vigor is not multiplicative to Weapon Damage Boost% and Attack Increase% so the value is not as good as most people think it is, the extra Godstat and the ability to select all 4 lines make Option A better in the long run (in my opinion at least).",
+      "numbers": ["2", "4", "60", "4"],
+      "figureIds": [],
+      "links": [],
+      "formatting": []
+    },
+    {
       "id": "block-1460",
       "tag": "p",
       "text": "",
@@ -8048,7 +8232,34 @@
       "formatting": []
     },
     {
+      "id": "block-1492",
+      "tag": "p",
+      "text": "5% Restoration from Restoration’s 2-piece is also a negligible stat so go for whatever here. I do want to mention that Protected Soul is taken in Korea because the 4-piece passive has Weapon Damage Boost. If they add this stat to this card set later for Global, then Protected 2 piece now would be best so you can unlock the 4 piece passive when the next two Cards arrive…but this, in my opinion, is highly unlikely. I’m betting Protected Soul will NOT get Weapon Damage Boost % in our version.",
+      "numbers": ["5", "2", "4", "2", "4"],
+      "figureIds": [],
+      "links": [],
+      "formatting": []
+    },
+    {
       "id": "block-1461",
+      "tag": "p",
+      "text": "",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": []
+    },
+    {
+      "id": "block-1493",
+      "tag": "p",
+      "text": "",
+      "numbers": [],
+      "figureIds": [],
+      "links": [],
+      "formatting": []
+    },
+    {
+      "id": "block-1494",
       "tag": "p",
       "text": "",
       "numbers": [],
@@ -8076,7 +8287,7 @@
     {
       "id": "block-0633",
       "tag": "p",
-      "text": "Daevanion Boards resembles the Paragon Board from Diablo 4. You have 8 total boards and each tile you unlock gives you stats and or skill levels. Respecing points is nearly free so don’t sweat being locked into your tiles when you spend them.",
+      "text": "Daevanion Boards resemble the Paragon Board from Diablo 4. You have 8 total boards and each tile you unlock gives you stats and or skill levels. Respecing points is nearly free so don’t sweat being locked into your tiles when you spend them.",
       "numbers": ["4", "8"],
       "figureIds": [],
       "links": [],
